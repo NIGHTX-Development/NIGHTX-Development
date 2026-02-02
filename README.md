@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+const nightxStack = {
+  frontend: ["React", "Vue", "Three.js", "GSAP"],
+  backend: ["Node.js", "Python", "Go"],
+  databases: ["MongoDB", "PostgreSQL", "Redis"],
+  devOps: ["Docker", "Kubernetes", "AWS"],
+  design: ["Figma", "Blender", "After Effects"],
+  languages: ["JavaScript/TypeScript", "Python", "Rust", "Java"]
+};

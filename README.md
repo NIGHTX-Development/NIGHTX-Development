@@ -1,26 +1,15 @@
-## Hi there 👋
+NIGHTX DEVELOPMENT
+https://via.placeholder.com/1200x300/0d1117/ffffff?text=NIGHTX+DEVELOPMENT+%257C+Full+Stack+Developer
 
-<!--
-**NIGHTX-Development/NIGHTX-Development** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 About Me
+Full Stack Developer specializing in Lua, CSS, HTML, JavaScript, and UI/UX design.
 
-Here are some ideas to get you started:
+🛠 Skills
+Frontend: HTML5, CSS3, JavaScript, TypeScript, React, Vue.js
+Backend: Lua, Node.js, Express.js, Python
+UI/UX: Figma, Adobe XD, Tailwind CSS, SASS
+Tools: Git, VS Code, Docker, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
-const nightxStack = {
-  frontend: ["React", "Vue", "Three.js", "GSAP"],
-  backend: ["Node.js", "Python", "Go"],
-  databases: ["MongoDB", "PostgreSQL", "Redis"],
-  devOps: ["Docker", "Kubernetes", "AWS"],
-  design: ["Figma", "Blender", "After Effects"],
-  languages: ["JavaScript/TypeScript", "Python", "Rust", "Java"]
-};
+📊 GitHub Stats
+https://github-readme-stats.vercel.app/api?username=NIGHTX-DEV&show_icons=true&theme=radical
+https://github-readme-stats.vercel.app/api/top-langs/?username=NIGHTX-DEV&layout=compact&theme=radical
